@@ -2,7 +2,7 @@
 
 **AI-native Builder · Tax Tech Founder · Vibe-Coding Educator**
 
-I design and ship production AI-native operations systems for tax & accounting workflows in South Korea—combining multi-agent automation, voice-to-action pipelines, document intelligence, and developer guardrails.
+I design and build AI-native operations tools and developer guardrails for tax & accounting workflows in South Korea—focusing on multi-agent automation, document intelligence, and safe coding-agent practices.
 
 - 🏢 Founder at **Inwoo Tax Group** ([jintax.kr](https://jintax.kr))
 - 𝕏 Building in public on X: [@kind_zino_tax](https://x.com/kind_zino_tax)
@@ -14,22 +14,22 @@ I design and ship production AI-native operations systems for tax & accounting w
 ## What I'm Building
 
 ### Public & Open Source
-- **[kr-agent-pii-guard](https://github.com/jinho-inwoo/kr-agent-pii-guard)** — Zero-dependency Korean PII detection guardrail (`PreToolUse` hook + CLI scanner) for AI coding agents (Grok Build, Claude Code, Codex, MCP workflows). Prevents accidental leaks of Resident Registration Numbers, Business Registration Numbers, Corporate IDs, and phone numbers before outbound tool calls execute.
+- **[kr-agent-pii-guard](https://github.com/jinho-inwoo/kr-agent-pii-guard)** — Zero-dependency Korean PII detection & redaction guardrail (`PreToolUse` hook + CLI scanner) for AI coding agents and CI workflows. Helps prevent accidental leaks of Korean Resident Registration Numbers and organizational identifiers before outbound tool calls execute.
 
-### Production Systems *(Private Repositories)*
-- **AI-Native Tax & Accounting Platform** — Clean-architecture web platform automating tax review workflows, client ops, and real-time VAT/withholding ingestion.
-- **Voice-to-Action Call Pipeline** — Automated call transcription, speaker diarization, and CRM/task matching built in Python & Node.js.
-- **Codebase Atlas & Multi-Agent Tooling** — Daily automated codebase measurement, architecture diagram generation, and internal agent-skill ecosystems with strict PII & read-only invariants.
+### Internal & Applied AI Systems *(Private Repositories)*
+- **Tax & Accounting Ops Automation** — Internal workflow tools supporting tax document review, task orchestration, and structured data pipelines.
+- **Document & Communications Assistant** — Internal AI workflows for summarizing structured records, drafting routine operational notes, and reducing manual back-office friction.
+- **Multi-Agent Developer Tooling** — Automated codebase indexing, architecture visualization, and custom agent-skill harnesses with strict read-only and safety boundaries.
 
 ---
 
-## Core Stack
+## Core Focus Areas
 
-`Python` · `Node.js / TypeScript` · `PostgreSQL` · `Cloudflare Workers` · `MCP (Model Context Protocol)` · `Multi-Agent Workflows` · `Coding Agents`
+`Python` · `Node.js / TypeScript` · `MCP (Model Context Protocol)` · `Multi-Agent Workflows` · `Coding Agents` · `Safety Guardrails`
 
 ---
 
 ## Currently Exploring
-- Autonomous coding agents & multi-worktree engineering workflows (**Grok Build**)
-- High-throughput real-time document & voice agent pipelines (**Grok API**)
-- Autonomous back-office AI ops (**Grok Bot**)
+- Autonomous coding agents & multi-worktree engineering workflows
+- High-throughput real-time document & reasoning API pipelines
+- Autonomous back-office AI operations & build-in-public developer tools
